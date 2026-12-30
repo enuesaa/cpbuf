@@ -1,6 +1,6 @@
 module github.com/enuesaa/cpbuf
 
-go 1.27.0
+go 1.27.5
 
 require (
 	github.com/c-bata/go-prompt v0.2.6
